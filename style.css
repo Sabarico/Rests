@@ -1,0 +1,322 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif; 
+}
+
+:root {
+    --bg-blush: #ebd5cd;        
+    --dark-green: #484f3e;      
+    --accent-tan: #d9ab83;      
+    --accent-green: #747d63;   
+    --white: #ffffff;
+    --text-dark: #222222;
+}
+
+body {
+    background-color: var(--bg-blush);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.template-container {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    width: 100%;
+    max-width: 1300px;
+    gap: 40px;
+    align-items: start;
+}
+
+.slides-showcase {
+    width: 100%;
+}
+
+.slides-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.slide-thumbnail {
+    background-color: var(--white);
+    border-radius: 4px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    position: relative;
+    padding: 16px;
+}
+
+.dark-green { background-color: var(--dark-green); color: var(--white); }
+.white { background-color: var(--white); color: var(--dark-green); }
+.span-two-cols { grid-column: span 2; }
+.height-short { aspect-ratio: 16 / 6; }
+
+.text-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.slide-label {
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    font-weight: 300;
+}
+
+.layout-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+    padding-left: 30px;
+}
+
+.list-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.diamond-icon {
+    color: var(--accent-green);
+    font-size: 0.8rem;
+}
+
+.line {
+    width: 60%;
+    height: 4px;
+    background-color: #f0f0f0;
+    border-radius: 2px;
+}
+
+.split-slide {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0;
+}
+
+.flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-placeholder-inner {
+    width: 70%;
+    height: 70%;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.slide-right {
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.slide-right h4 {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    font-weight: normal;
+}
+
+.text-placeholder-line {
+    width: 90%;
+    height: 4px;
+    background-color: #e5e7eb;
+    margin-bottom: 6px;
+}
+
+.text-placeholder-line.short { width: 50%; }
+
+.cover-slide {
+    padding: 40px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+}
+
+.cover-content h2 {
+    font-size: 2.2rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    margin-bottom: 5px;
+}
+
+.cover-content .subtitle {
+    font-size: 0.9rem;
+    color: var(--accent-tan);
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+}
+
+.badge-row {
+    display: flex;
+    gap: 4px;
+}
+
+.badge {
+    height: 15px;
+    width: 50px;
+    border-radius: 0 4px 4px 0;
+}
+.badge.tan { background-color: var(--accent-tan); width: 65px; }
+.badge.green { background-color: var(--accent-green); }
+
+/* Decorative framing matching image layout overlaps */
+.overlapping-image-container {
+    position: relative;
+    width: 100%;
+    height: 110%;
+}
+
+.image-frame {
+    background-color: #f5eeea;
+    padding: 10px;
+    width: 100%;
+    height: 100%;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.main-image-placeholder {
+    width: 100%;
+    height: 100%;
+    background-color: #bbb;
+    background-image: repeating-linear-gradient(45deg, #ccc 0px, #ccc 10px, #bbb 10px, #bbb 20px);
+}
+
+.toc-slide {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    padding: 0;
+}
+
+.toc-left {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.toc-image-placeholder {
+    width: 90%;
+    height: 90%;
+    background-color: #eaeaea;
+}
+
+.toc-right {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.toc-right h4 {
+    font-size: 1.3rem;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.toc-list {
+    list-style: none;
+}
+
+.toc-list li {
+    font-size: 0.8rem;
+    margin-bottom: 8px;
+    color: #cbd5e1;
+    display: flex;
+    gap: 10px;
+}
+
+.toc-list li span {
+    color: var(--accent-tan);
+}
+
+.info-sidebar {
+    padding-left: 20px;
+}
+
+.sidebar-sticky-content {
+    position: relative;
+}
+
+.main-title {
+    font-size: 3rem;
+    font-weight: 400;
+    line-height: 1.1;
+    color: var(--text-dark);
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+}
+
+.description {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #555555;
+    margin-bottom: 35px;
+    max-width: 440px;
+}
+
+.software-badges {
+    display: flex;
+    gap: 12px;
+}
+
+.badge-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: bold;
+    color: white;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.badge-icon.ppt { background-color: #d83b01; }
+.badge-icon.slides { background-color: #f4b400; font-size: 1.1rem; }
+.badge-icon.pdf { background-color: #f40f02; font-size: 0.75rem; }
+.badge-icon.psd { background-color: #001e36; color: #31a8ff; }
+
+@media (max-width: 1024px) {
+    .template-container {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+    .info-sidebar {
+        padding-left: 0;
+        order: -1; 
+    }
+}
+
+@media (max-width: 600px) {
+    .slides-grid {
+        grid-template-columns: 1fr;
+    }
+    .span-two-cols {
+        grid-column: span 1;
+    }
+    .cover-slide {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .overlapping-image-container {
+        height: 160px;
+    }
+    .main-title {
+        font-size: 2.2rem;
+    }
+}
